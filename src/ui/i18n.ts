@@ -343,9 +343,9 @@ export const TEXT = {
     en: "Five weeks of an invented salon, from bookings to the till and the takings.",
   },
   demoInBrowser: {
-    ja: "ブラウザの中だけで動きます。登録は要りません。",
-    zh: "只在瀏覽器中執行，無需註冊。",
-    en: "Runs in your browser. No sign-up.",
+    ja: "登録不要",
+    zh: "無需註冊",
+    en: "No sign-up needed",
   },
   shopSignIn: { ja: "店の方のサインイン", zh: "店家登入", en: "Shop sign-in" },
   shopSignInNote: {
